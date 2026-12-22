@@ -1,0 +1,17 @@
+{
+  "name": "coreops-microsite",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "COREOPS 2.0 enterprise microsite with serverless inquiry email delivery",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node --env-file-if-exists=.env scripts/dev-server.mjs",
+    "test": "node --test tests/inquiry.test.mjs tests/content.test.mjs",
+    "test:e2e": "npm run build && node tests/e2e.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
